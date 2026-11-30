@@ -9,10 +9,14 @@ Here we post issues  or news for the following purposes:
 
 NEWS
 
+30/11/2026
+
+Introduced support for Slurm in mavisp_automatization, introduced ThermoMPNN with GPU support, and collected data for the sasa module without dependency on mutatex and phosphorylation. 
+
 12/11/2026
 
 a new version of the mutatex_automatization, mavisp_automatization, mavisp.py and downstream_analysis package is available where we support:
-- a dedicate module for phosphorylation which replace the general ptm ones. This will allow to develop tailored modules for each different PTM in the future since they same logic cannot be applied to all.
+- a dedicated module for phosphorylation which replaces the general ptm ones. This will allow us to develop tailored modules for each different PTM in the future since the same logic cannot be applied to all.
 - a migration from pandas to polars in Cancermuts for REVEL, dbPTM, and COSMIC. Fixed gnomAD annotation when exome or genome allele count data are missing and fixed COSMIC cancer site and histology metadata handling to filter out None values in Cancermuts
 - Handle missing Ensembl transcript IDs in mavisp_automatization
 - Added splicing module support in mavisp.py using Pangolin and SpliceAI
