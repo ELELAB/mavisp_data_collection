@@ -12,6 +12,7 @@ NEWS
 30/11/2026
 
 Introduced support for Slurm in mavisp_automatization, introduced ThermoMPNN with GPU support, and collected data for the sasa module without dependency on mutatex and phosphorylation. 
+Mutatex workflow for data collection has been updated with proper dictionary for database and version, as well as with support to cofactor-bound proteins.  
 
 12/11/2026
 
