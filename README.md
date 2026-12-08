@@ -9,6 +9,10 @@ Here we post issues  or news for the following purposes:
 
 NEWS
 
+08/12/2026
+
+Support for cofactor binding state in MutateX pipelines and mavisp_automatization 
+
 02/12/2026
 
 Introduced RASP with GPU support in mavisp_automatization
