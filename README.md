@@ -9,6 +9,11 @@ Here we post issues  or news for the following purposes:
 
 NEWS
 
+13/12/2026
+Introduction of dictionaries for stability and local interactions in all the workflows that are relevant
+Support for linker design in mavis_automatization
+Inclusion of ENST_ID in automatization, cancermuts and mavisp.py
+
 08/12/2026
 
 Support for cofactor binding state in MutateX pipelines and mavisp_automatization 
