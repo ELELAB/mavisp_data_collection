@@ -9,6 +9,10 @@ Here we post issues  or news for the following purposes:
 
 NEWS
 
+17/12/2026 
+
+The script string2pdb was modified to retry failed UniProt requests and prevent writing empty sequences to AlphaFold-Multimer input files.
+
 15/12/2026
 
 Inclusion of support for transcript ID in the mavisp workflows as well as a better handling for Models with linker replacement within mavisp_automatization
