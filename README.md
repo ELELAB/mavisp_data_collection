@@ -9,6 +9,10 @@ Here we post issues  or news for the following purposes:
 
 NEWS
 
+15/12/2026
+
+Inclusion of support for transcript ID in the mavisp workflows as well as a better handling for Models with linker replacement within mavisp_automatization
+
 13/12/2026
 Introduction of dictionaries for stability and local interactions in all the workflows that are relevant
 Support for linker design in mavis_automatization
